@@ -1,0 +1,72 @@
+{
+ "squeeze": {
+  "tag": "squeeze_end t=1.0",
+  "contact_nodes": 82,
+  "surface_nodes": 108,
+  "contact_node_fraction": 0.7592592592592593,
+  "cpress_mean_contact_kPa": 27.79568483292683,
+  "cpress_max_kPa": 97.5913,
+  "cpress_mean_all_kPa": 21.104131076851854,
+  "cshear_mag_mean_contact_kPa": 5.232664512265883,
+  "skin_stress_kPa": {
+   "n": 1408,
+   "mises_mean": 15.604583473011365,
+   "mises_p50": 14.3397,
+   "mises_p99": 56.008,
+   "mises_max": 69.9173,
+   "pressure_mean": 14.838700128977274,
+   "pressure_min": -0.9880629999999999,
+   "pressure_max": 45.4935
+  },
+  "sep_stress_kPa": {
+   "n": 22510,
+   "mises_mean": 15.801468857485562,
+   "mises_p50": 14.3849,
+   "mises_p99": 60.565,
+   "mises_max": 72.3918,
+   "pressure_mean": 1.9737102710559309,
+   "pressure_min": -46.5685,
+   "pressure_max": 35.521499999999996
+  },
+  "sep_surface": {
+   "nodes": 810,
+   "in_contact": 117,
+   "cpress_mean_contact_kPa": 26.850804144444446
+  }
+ },
+ "slide5": {
+  "tag": "slide inc5 t=0.0675",
+  "contact_nodes": 82,
+  "surface_nodes": 108,
+  "contact_node_fraction": 0.7592592592592593,
+  "cpress_mean_contact_kPa": 27.39210400853659,
+  "cpress_max_kPa": 92.7496,
+  "cpress_mean_all_kPa": 20.797708599074078,
+  "cshear_mag_mean_contact_kPa": 5.1474531245891235,
+  "skin_stress_kPa": {
+   "n": 1408,
+   "mises_mean": 15.043095582386364,
+   "mises_p50": 13.400099999999998,
+   "mises_p99": 53.862899999999996,
+   "mises_max": 68.0652,
+   "pressure_mean": 14.654937444460227,
+   "pressure_min": -1.02246,
+   "pressure_max": 45.0635
+  },
+  "sep_stress_kPa": {
+   "n": 22510,
+   "mises_mean": 15.833194788804974,
+   "mises_p50": 14.4612,
+   "mises_p99": 59.5925,
+   "mises_max": 70.3888,
+   "pressure_mean": 1.8744241799671257,
+   "pressure_min": -46.5854,
+   "pressure_max": 34.1599
+  },
+  "sep_surface": {
+   "nodes": 810,
+   "in_contact": 117,
+   "cpress_mean_contact_kPa": 26.474359393196586
+  }
+ }
+}

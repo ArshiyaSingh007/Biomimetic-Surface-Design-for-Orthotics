@@ -1,0 +1,31 @@
+{
+ "design": "flat",
+ "cfg": {
+  "d": 0.0
+ },
+ "steps": 6000,
+ "mech": {
+  "mu_eff": 0.5996948480606079,
+  "peak_p_kPa": 253.95118713378906,
+  "p99_p_kPa": 194.19488525390625,
+  "mean_p_kPa": 68.92293548583984,
+  "contact_frac": 0.8290550112724304,
+  "load_balance": 0.9707455635070801,
+  "slip_frac_of_contact": 1.0,
+  "land_frac": 1.0
+ },
+ "time_s": 942.1717956066132,
+ "moisture": {
+  "w_mean_um": 55.63235071973528,
+  "w_max_um": 83.33880411461169,
+  "w_under_contact_um": 55.63235071973528,
+  "w_in_slots_um": null,
+  "drainage_fraction": 0.9748269894748871,
+  "contact_area_frac_grid": 1.0
+ },
+ "stress_kPa": {
+  "skin_vm_p99": 89.7995834350586,
+  "skin_vm_max": 90.78289031982422,
+  "sil_vm_p99": 73.474853515625
+ }
+}

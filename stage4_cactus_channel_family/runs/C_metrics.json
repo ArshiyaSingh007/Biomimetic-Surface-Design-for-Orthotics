@@ -1,0 +1,35 @@
+{
+ "design": "C",
+ "cfg": {
+  "d": 0.25,
+  "kind": "seg",
+  "slide_dir": "y"
+ },
+ "steps": 6000,
+ "mech": {
+  "mu_eff": 0.5915977358818054,
+  "peak_p_kPa": 1440.8062744140625,
+  "p99_p_kPa": 547.0242309570312,
+  "mean_p_kPa": 62.07506561279297,
+  "contact_frac": 0.6137049794197083,
+  "load_balance": 0.8742966651916504,
+  "slip_frac_of_contact": 1.0,
+  "land_frac": 0.7739700078964233,
+  "groove_gap_mean_mm": 0.1396242082118988,
+  "groove_open_frac": 1.0
+ },
+ "time_s": 894.5795786380768,
+ "moisture": {
+  "w_mean_um": 25.161592554161917,
+  "w_max_um": 37.436383632199906,
+  "w_under_contact_um": 25.04685203255034,
+  "w_in_slots_um": 25.63012394542889,
+  "drainage_fraction": 0.9529518052804854,
+  "contact_area_frac_grid": 0.80328125
+ },
+ "stress_kPa": {
+  "skin_vm_p99": 108.60478210449219,
+  "skin_vm_max": 322.3052062988281,
+  "sil_vm_p99": 131.37327575683594
+ }
+}

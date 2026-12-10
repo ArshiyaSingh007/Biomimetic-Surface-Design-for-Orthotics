@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+scipy
+matplotlib
+pyvista   # texture renders only
+pillow    # figure scripts only

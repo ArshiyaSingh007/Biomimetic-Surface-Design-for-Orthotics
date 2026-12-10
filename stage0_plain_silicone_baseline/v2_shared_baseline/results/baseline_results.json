@@ -1,0 +1,47 @@
+{
+ "mechanics": {
+  "F_normal_per_pad_N": 14.961570975869343,
+  "F_tangential_per_pad_N": 2.5289967116840204,
+  "F_ratio_eff_mu": 0.16903283189732507,
+  "p_peak_kPa": 386.82036755165336,
+  "p_mean_contact_kPa": 70.72464674409622,
+  "contact_area_fraction": 0.9065963452084365,
+  "slip_area_fraction": 0.024193642650956283,
+  "max_slip_mm": 0.41205278824451524,
+  "patch_area_mm2": 233.34174767216314,
+  "shear_peak_kPa": 136.91175706497975
+ },
+ "E1": 14.201802427627772,
+ "E2": [
+  17.643655174256427,
+  17.620351183169934
+ ],
+ "mechanics_seed1": {
+  "F_normal_per_pad_N": 14.81035487375349,
+  "F_tangential_per_pad_N": 2.4985826071435246,
+  "F_ratio_eff_mu": 0.1687051139855835,
+  "p_peak_kPa": 454.84233491205714,
+  "p_mean_contact_kPa": 70.84051517738338,
+  "contact_area_fraction": 0.8959655425405202,
+  "slip_area_fraction": 0.054494487826096845,
+  "max_slip_mm": 0.4766667621638374,
+  "patch_area_mm2": 233.34174767216314,
+  "shear_peak_kPa": 155.33184874242073
+ },
+ "moisture": {
+  "rel_L2_pinn_vs_fem": 0.058216099953561945,
+  "peak_c_contact_fem": 54.97508356464567,
+  "peak_c_free_fem": 0.1494282650297525,
+  "peak_c_pinn": 55.242202794644044,
+  "accum_ratio_contact_over_free_fem": 296.24350543638496,
+  "accum_ratio_pinn": 284.627295781061,
+  "centre_kappa_mean": 0.0027084401574247984,
+  "time_s": 23.063621044158936,
+  "params": {
+   "h0": 1.0,
+   "hmin": 0.1,
+   "p0_MPa": 0.02,
+   "q": 0.01
+  }
+ }
+}
